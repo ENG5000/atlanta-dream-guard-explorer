@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dream Guard Explorer</title>
-<meta name="claude:search" content="An interactive scouting tool for the Atlanta Dream's guards. Type or tap a guard's name to see her season stats, a three-point shot chart by court zone, assisted versus self-created threes, and a what-if projection for taking more threes per game. Looks like a basketball scouting card with a hardwood shot chart.">
+<title>Atlanta Dream 3PT Shooting Progression Chart</title>
+<meta name="claude:search" content="A three-point shooting progression chart for the Atlanta Dream's guards. Type or tap a guard's name to see her season stats, a three-point shot chart by court zone, assisted versus self-created threes, and a what-if projection for taking more threes per game. Looks like a basketball scouting card with a hardwood shot chart.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap">
 <style>
@@ -48,7 +48,7 @@ button,input,select{font:inherit}:focus-visible{outline:3px solid var(--sky);out
 </style>
 <header class="band top"><div class="in">
   <div style="display:grid;gap:6px">
-    <h1>Dream Guard Explorer</h1>
+    <h1>Atlanta Dream 3PT Shooting Progression Chart</h1>
     <p id="sub">Type a guard's name to see her shooting profile.</p>
   </div>
   <form class="find" id="find" autocomplete="off">
@@ -218,7 +218,7 @@ addEventListener("hashchange",route);
 function route(){ const s=location.hash.slice(1); show(P.find(p=>p.slug===s)||P[0]); }
 
 function show(p){
-  cur=p; document.title=`${p.name} · Dream Guard Explorer`;
+  cur=p; document.title=`${p.name} · Atlanta Dream 3PT Shooting`;
   for(const a of $("chips").children) a.toggleAttribute("aria-current",a.dataset.s===p.slug);
   const r=p.reg, first=p.name.split(" ")[0];
   $("jn").textContent=p.jersey; $("pname").textContent=p.name;

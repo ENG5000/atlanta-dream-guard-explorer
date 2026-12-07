@@ -1,4 +1,4 @@
-# Atlanta Dream Guard Explorer
+# Atlanta Dream 3PT Shooting Progression Chart
 
 Client view of the Atlanta Dream's 2026 guards: enter a guard's name to see her season stats, three-point shot chart by zone, assisted vs. self-created threes, and a what-if projection for taking more threes per game.
 
